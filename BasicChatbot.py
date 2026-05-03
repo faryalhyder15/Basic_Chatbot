@@ -64,11 +64,6 @@ RESPONSES = {
         "Python was created by Guido van Rossum in 1991. It's now the most popular programming language!",
     ],
 
-    # CodeAlpha
-    ("codealpha", "code alpha", "internship", "company"): [
-        "CodeAlpha is a leading software development company. This chatbot was built during their Python internship!",
-    ],
-
     # Thanks
     ("thanks", "thank you", "thx", "ty", "thank u"): [
         "You're welcome! ",
@@ -144,7 +139,6 @@ def typing_effect(text: str, delay: float = 0.015):
 def chat():
     print("\n" + "═" * 54)
     print("            CODEBOT — Python Chatbot  ")
-    print("          CodeAlpha Python Internship")
     print("═" * 54)
 
     typing_effect("\n  CodeBot: Hello! I'm CodeBot ")
