@@ -2,8 +2,6 @@
 
 A simple and interactive **command-line chatbot** built using Python. This chatbot can respond to user inputs, tell jokes, provide time/date, and simulate real conversation with a typing effect.
 
-Developed as part of the **CodeAlpha Python Internship**.
-
 ---
 
 ## 🚀 Features
@@ -90,12 +88,6 @@ CodeBot : Goodbye! Come back anytime!
 * 🎤 Voice input and output
 * 📚 Learning-based responses
 * 🌍 Multi-language support
-
----
-
-## 🙌 Acknowledgment
-
-This project was developed during the **CodeAlpha Internship Program** to practice Python fundamentals and logic building.
 
 ---
 
